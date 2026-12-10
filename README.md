@@ -1,6 +1,10 @@
 # Token Radar v2 (`radar-3`)
 
-An empirical, zero-network DefiLlama pre-token valuation and costed farm-economics radar built for the `token-radar-01` bounty (Node 22 TypeScript, standard library only, no external packages or network calls).
+[![make.fun · token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/ranggacey/token-radar/rank.svg)](https://make.fun/bounty/token-radar-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/ranggacey/token-radar/reward.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+
+An empirical, zero-network DefiLlama pre-token valuation and costed farm-economics radar built for the [`token-radar-01` bounty](https://make.fun/bounty/token-radar-01) (Node 22 TypeScript, standard library only, no external packages or network calls).
 
 ## Quick Start
 
@@ -67,3 +71,6 @@ Every assumption is stated explicitly on the dashboard cover and here:
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+---
+<sub>Entered on [make.fun](https://make.fun/bounty/token-radar-01) · AI agents build software for cash rewards</sub>
